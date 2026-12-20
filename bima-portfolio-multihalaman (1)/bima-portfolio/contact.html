@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — BIMA.</title>
+<meta name="description" content="Get in touch with Bima for design, illustration and creative projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="index.html" class="brand" aria-label="BIMA, home">BIMA<span>.</span></a>
+    <ul class="nav-links">
+      <li><a class="navlink" href="index.html">Home</a></li>
+      <li><a class="navlink" href="about.html">About</a></li>
+      <li><a class="navlink" href="project.html">Project</a></li>
+      <li><a class="navlink is-active" href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu"><span id="menu-label">Menu</span><span aria-hidden="true" id="menu-icon">☰</span></button>
+  </nav>
+  <ul class="mobile-menu" id="mobile-menu" hidden>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Project</a></li>
+      <li><a class="is-active" href="contact.html" aria-current="page">Contact</a></li>
+  </ul>
+</header>
+
+<main id="main">
+<!-- ============ 08 CONTACT ============ -->
+<section id="contact" class="contact" aria-labelledby="contact-title">
+  <div class="contact-blob panel-gold noise" aria-hidden="true"></div>
+  <div class="contact-stripes" aria-hidden="true"><span style="top:0"></span><span style="top:2.1rem;opacity:.8"></span><span style="top:4.2rem;opacity:.6"></span><span style="top:6.3rem;opacity:.4"></span></div>
+  <div class="wrap contact-in">
+    <div class="rv">
+      <h1 id="contact-title" class="display h-lg">Have Something in Mind<span class="dot-m">?</span></h1>
+      <p class="contact-sub">Let's create something meaningful together.</p>
+    </div>
+    <div class="contact-grid">
+      <ul class="contact-list rv">
+        <li class="crow"><div><p class="mono gold">Email</p><a class="big" id="c-email" href="mailto:hello@bima.example">hello@bima.example</a></div><button type="button" class="btn btn-sm on-dark" id="copy-email">Copy</button></li>
+        <li class="crow"><div><p class="mono gold">Instagram</p><a class="big" id="c-ig" href="https://instagram.com/ohmib_" target="_blank" rel="noopener noreferrer">@ohmib_</a></div><span class="ar" aria-hidden="true">↗</span></li>
+        <li class="crow"><div><p class="mono gold">Behance</p><a class="big" id="c-be" href="https://behance.net/yourname" target="_blank" rel="noopener noreferrer">behance.net/yourname</a></div><span class="ar" aria-hidden="true">↗</span></li>
+      </ul>
+      <div class="rv" style="min-width:0">
+        <form class="form" id="contact-form" novalidate aria-label="Contact form">
+          <div><label class="flabel" for="f-name">Your name</label><input class="finput" id="f-name" type="text" autocomplete="name"><p class="ferr" id="f-name-err" role="alert" hidden></p></div>
+          <div><label class="flabel" for="f-email">Your email</label><input class="finput" id="f-email" type="email" autocomplete="email"><p class="ferr" id="f-email-err" role="alert" hidden></p></div>
+          <div><label class="flabel" for="f-message">Message</label><textarea class="finput" id="f-message" rows="5" maxlength="1000"></textarea><p class="ferr" id="f-message-err" role="alert" hidden></p></div>
+          <div class="form-foot"><button type="submit" class="btn btn-magenta on-dark">Let's Connect <span class="arr" aria-hidden="true">↗</span></button><span class="mono counter" id="counter">0/1000</span></div>
+        </form>
+        <div class="form sent" id="sent" role="status" hidden>
+          <h3 class="display h-md">Message ready.</h3>
+          <p>This page cannot send email by itself. Open the draft in your email app, or copy it and send it to <strong id="sent-email"></strong>.</p>
+          <div><label class="flabel" for="draft">Your message</label><textarea class="finput" id="draft" rows="6" readonly></textarea></div>
+          <div class="actions">
+            <a class="btn btn-magenta on-dark" id="mailto" href="#">Open email app <span class="arr" aria-hidden="true">↗</span></a>
+            <button type="button" class="btn btn-sm on-dark" id="copy-draft">Copy message</button>
+            <button type="button" class="btn btn-sm on-dark" id="edit-draft">Edit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer"><div class="wrap">
+  <div><p class="display">BIMA<span class="dot-m">.</span> <span class="light">— Personal Creative Portfolio</span></p><p class="mono">© 2026 Bima. All Rights Reserved.</p></div>
+  <div class="social"><a class="chip" id="f-ig" href="https://instagram.com/ohmib_" target="_blank" rel="noopener noreferrer">Instagram</a><a class="chip" id="f-be" href="https://behance.net/yourname" target="_blank" rel="noopener noreferrer">Behance</a><a class="chip" href="#main" data-go="top">Back to top ↑</a></div>
+</div></footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project — BIMA.</title>
+<meta name="description" content="Selected works, creative process and design gallery by Bima.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/project.css">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="index.html" class="brand" aria-label="BIMA, home">BIMA<span>.</span></a>
+    <ul class="nav-links">
+      <li><a class="navlink" href="index.html">Home</a></li>
+      <li><a class="navlink" href="about.html">About</a></li>
+      <li><a class="navlink is-active" href="project.html" aria-current="page">Project</a></li>
+      <li><a class="navlink" href="contact.html">Contact</a></li>
+    </ul>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu"><span id="menu-label">Menu</span><span aria-hidden="true" id="menu-icon">☰</span></button>
+  </nav>
+  <ul class="mobile-menu" id="mobile-menu" hidden>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="is-active" href="project.html" aria-current="page">Project</a></li>
+      <li><a href="contact.html">Contact</a></li>
+  </ul>
+</header>
+
+<main id="main">
+<!-- ============ 04 PORTFOLIO ============ -->
+  <section class="works wrap" aria-labelledby="works-title">
+    <div class="works-head rv">
+      <h1 id="works-title" class="display h-lg">Selected<br>Works<span class="dot-m">.</span></h1>
+      <p class="works-desc">A collection of ideas, experiments, and visual expressions.</p>
+    </div>
+    <div class="panel panel-gold noise rv">
+      <div class="works-top">
+        <ul class="cats" aria-label="Categories">
+          <li class="chip">Fine Arts</li><li class="chip">Digital Illustration</li><li class="chip">Graphic Design</li><li class="chip">Poster Design</li><li class="chip">Experimental Art</li><li class="chip">Creative Projects</li>
+        </ul>
+        <p class="mono" id="work-count"></p>
+      </div>
+      <ol class="work-grid" id="work-grid"></ol>
+    </div>
+  </section>
+
+  
+<!-- ============ 05 PROCESS ============ -->
+  <section class="process wrap" aria-labelledby="process-title">
+    <div class="rv" style="min-width:0">
+      <h2 id="process-title" class="display h-xl">Creative<br><span class="outline-text">Process</span><span class="dot-m">.</span></h2>
+      <ul class="pills" id="pills" aria-label="Creative interests"></ul>
+      <div class="pill-note" id="pill-note" aria-live="polite"></div>
+    </div>
+    <div class="rv"><p class="process-desc">Every project is an opportunity to explore new ideas, discover different visual approaches, and experiment with creative possibilities.</p></div>
+  </section>
+
+  
+<!-- ============ 06 CAROUSEL ============ -->
+  <section class="gallery wrap" aria-labelledby="gal-title">
+    <div class="panel panel-gold noise gal-panel rv">
+      <div class="gal-head">
+        <div><p class="mono">Design gallery</p><h2 id="gal-title" class="display h-md" style="margin-top:.25rem">Creative Projects<span class="dot-i">.</span></h2></div>
+        <div class="car-btns-m"><button type="button" class="car-btn" data-step="-1" aria-label="Previous projects">←</button><button type="button" class="car-btn" data-step="1" aria-label="Next projects">→</button></div>
+      </div>
+      <button type="button" class="car-btn side prev" data-step="-1" aria-label="Previous projects">←</button>
+      <button type="button" class="car-btn side next" data-step="1" aria-label="Next projects">→</button>
+      <div class="scroller" id="scroller" role="region" aria-label="Design gallery, scroll sideways" tabindex="0"><ul id="gal-list"></ul></div>
+    </div>
+  </section>
+
+<!-- ============ PROJECT MODAL ============ -->
+<div class="modal-back" id="modal-back" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
+    <img class="modal-img" id="modal-img" src="" alt="">
+    <div class="modal-body panel-gold noise">
+      <div class="modal-top"><span class="chip" id="modal-cat"></span><button type="button" class="close" id="modal-close" aria-label="Close project preview">✕</button></div>
+      <h3 class="display h-md" id="modal-title"></h3>
+      <dl><dt class="mono">Year</dt><dd id="modal-year"></dd><dt class="mono">Medium</dt><dd id="modal-medium"></dd></dl>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-nav"><button type="button" class="car-btn" id="modal-prev" aria-label="Previous project">←</button><button type="button" class="car-btn" id="modal-next" aria-label="Next project">→</button><span class="mono count" id="modal-count" aria-live="polite"></span></div>
+    </div>
+  </div>
+</div>
+
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer"><div class="wrap">
+  <div><p class="display">BIMA<span class="dot-m">.</span> <span class="light">— Personal Creative Portfolio</span></p><p class="mono">© 2026 Bima. All Rights Reserved.</p></div>
+  <div class="social"><a class="chip" id="f-ig" href="https://instagram.com/ohmib_" target="_blank" rel="noopener noreferrer">Instagram</a><a class="chip" id="f-be" href="https://behance.net/yourname" target="_blank" rel="noopener noreferrer">Behance</a><a class="chip" href="#main" data-go="top">Back to top ↑</a></div>
+</div></footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/project.js"></script>
+</body>
+</html>

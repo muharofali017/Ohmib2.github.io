@@ -1,0 +1,33 @@
+/* contact.css — halaman Contact */
+/* ---------- contact ---------- */
+.contact{position:relative;overflow:hidden;background:var(--ink)}
+.contact-blob{position:absolute;right:-10rem;bottom:-12rem;width:34rem;height:34rem;border-radius:50%}
+.contact-stripes{display:none;position:absolute;right:0;top:0;width:18rem;height:10rem;overflow:hidden}
+.contact-stripes span{position:absolute;right:-4rem;display:block;height:1.5rem;width:24rem;background:var(--mustard);transform:rotate(-24deg)}
+.contact-in{position:relative;padding-top:5rem;padding-bottom:5rem}
+.contact h1,.contact h2{max-width:13ch}
+.contact-sub{margin-top:1.5rem;font-size:1.3rem;font-weight:600}
+.contact-grid{margin-top:3rem;display:grid;gap:2.5rem}
+.contact-list{border-top:1px solid rgba(251,247,239,.2)}
+.crow{display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-bottom:1px solid rgba(251,247,239,.2);padding:1.25rem 0}
+.crow>div{min-width:0}
+.crow a.big{display:block;font:900 1.3rem/1.15 var(--font-display);font-stretch:118%;letter-spacing:-.03em;word-break:break-all;transition:color .2s}
+.crow a.big:hover{color:var(--gold)}
+.crow .ar{color:var(--gold);font-size:1.5rem}
+.form{border-radius:1.5rem;padding:1.5rem;background:var(--ink-2);border:2px solid var(--mustard);display:grid;gap:1.25rem}
+.flabel{display:block;margin-bottom:.4rem;font:500 .72rem var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.finput{width:100%;background:rgba(251,247,239,.06);color:var(--bone);border:2px solid rgba(251,247,239,.35);border-radius:1rem;padding:.9rem 1rem;font:500 1rem 'Archivo',sans-serif;transition:border-color .2s,background .2s}
+.finput:focus{outline:0;border-color:var(--gold);background:rgba(251,247,239,.1)}
+.finput[aria-invalid="true"]{border-color:#FF7AB8}
+textarea.finput{resize:vertical}
+.ferr{margin-top:.4rem;color:#FF8CC3;font-size:.9rem;font-weight:600}
+.form-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.counter{color:rgba(251,247,239,.6)}
+.sent h3{color:var(--gold)}
+.sent p{margin-top:.75rem;max-width:46ch}
+.sent .actions{margin-top:1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem}
+@media(min-width:768px){.contact-stripes{display:block}.contact-in{padding-top:7rem;padding-bottom:7rem}.crow a.big{font-size:1.9rem}.form{padding:2rem}}
+@media(min-width:1024px){.contact-grid{grid-template-columns:5fr 7fr;gap:3.5rem}}
+
+
+.contact-in{padding-top:8rem}

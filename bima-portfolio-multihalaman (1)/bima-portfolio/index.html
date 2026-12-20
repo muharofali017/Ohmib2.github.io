@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIMA. Portfolio</title>
+<meta name="description" content="Personal creative portfolio of Bima, fine arts student, visual artist and graphic designer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=DM+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<!-- ikon siluet Instagram dipakai berulang -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="silhouette" viewBox="0 0 200 200"><rect width="200" height="200" fill="#F1F3F6"/><circle cx="100" cy="78" r="36" fill="#8791A3"/><path d="M28 200C34 142 70 124 100 124c30 0 66 18 72 76z" fill="#8791A3"/></symbol>
+</svg>
+
+<a href="#main" class="skip">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav-wrap">
+  <nav class="nav-pill" aria-label="Primary">
+    <a href="index.html" class="brand" aria-label="BIMA, home">BIMA<span>.</span></a>
+    <ul class="nav-links">
+      <li><a class="navlink is-active" href="index.html" aria-current="page">Home</a></li>
+      <li><a class="navlink" href="about.html">About</a></li>
+      <li><a class="navlink" href="project.html">Project</a></li>
+      <li><a class="navlink" href="contact.html">Contact</a></li>
+    </ul>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu"><span id="menu-label">Menu</span><span aria-hidden="true" id="menu-icon">☰</span></button>
+  </nav>
+  <ul class="mobile-menu" id="mobile-menu" hidden>
+      <li><a class="is-active" href="index.html" aria-current="page">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Project</a></li>
+      <li><a href="contact.html">Contact</a></li>
+  </ul>
+</header>
+
+<main id="main">
+<!-- ============ 02 HERO ============ -->
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-panel panel-gold noise">
+      <div class="hero-bg" aria-hidden="true"><span class="outline-word" id="outline-word">BIMA</span><span class="hero-ring"></span></div>
+      <div class="sticker" aria-hidden="true">
+        <svg viewBox="0 0 200 200"><defs><path id="ring-hero" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs><text font-size="15" font-weight="500" fill="#F7CB4D" font-family="DM Mono, monospace"><textPath href="#ring-hero" textLength="458" lengthAdjust="spacing">FINE ARTS ✦ GRAPHIC DESIGN ✦ ILLUSTRATION ✦ </textPath></text></svg>
+        <b>✦</b>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-photo"><div class="parallax"><img class="portrait" src="images/bima-portrait.webp" alt="Black and white cutout portrait of Bima" width="1100" height="1100"></div></div>
+        <div class="hero-text">
+          <p class="mono rise">Portfolio ✦ 2026</p>
+          <h1 id="hero-title" class="display h-xl" style="margin-top:1rem">
+            <span style="display:block" class="rise">Visual</span>
+            <span style="display:block;--d:120ms" class="rise stroke-white">Artist.</span>
+          </h1>
+          <p class="hero-sub rise" style="--d:220ms">Fine Arts Student &amp; Creative Designer</p>
+          <p class="hero-desc rise" style="--d:300ms">Exploring ideas, experimenting with visuals, and transforming concepts into creative expressions.</p>
+          <div class="hero-cta rise" style="--d:380ms"><a href="#journey" class="btn btn-magenta" data-go="journey">Explore My Journey <span class="arr arr-d nudge" aria-hidden="true">↓</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- ============ 03 PROFILE & SOCIAL ============ -->
+  <section id="journey" class="profile wrap" aria-labelledby="works-title">
+    <div class="rv" style="display:flex;justify-content:center">
+      <div class="phone-wrap">
+        <div class="phone-halo" aria-hidden="true"></div>
+        <figure class="phone" aria-label="Simulasi profil Instagram">
+          <div class="phone-screen"><div class="ig">
+            <div class="ig-status"><span>00.52</span><span class="ig-notch"></span><span>▂▄▆ 8%</span></div>
+            <div class="ig-top"><span aria-hidden="true" style="font-size:16px">←</span><b id="ig-user">ohmib_</b><span class="more" aria-hidden="true">⋮</span></div>
+            <div class="ig-row">
+              <svg class="ig-avatar" aria-label="Foto profil"><use href="#silhouette"/></svg>
+              <div class="ig-stats"><div><b>0</b><span>postingan</span></div><div><b>492</b><span>pengikut</span></div><div><b>516</b><span>mengikuti</span></div></div>
+            </div>
+            <p class="ig-cat">Blog pribadi</p>
+            <span class="ig-threads"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M17.5 9.5C17 6.5 15 5 12 5 8.5 5 6.5 7.5 6.5 12s2 7 5.5 7c3 0 4.8-1.6 4.8-3.6 0-2.4-2.2-3.4-4.6-3.3-2 .1-3 1-3 2.2 0 1.1 1 1.8 2.2 1.7 1.8-.1 2.7-1.4 2.7-4.3"/></svg><span id="ig-threads">ohmib_</span></span>
+            <div class="ig-by"><span class="faces"><img data-work="0" alt=""><img data-work="1" alt=""><img data-work="2" alt=""></span><p>Diikuti oleh <b>adit.hermawan_</b>, <b>ffwwaa_ii</b>, dan <b>24 lainnya</b></p></div>
+            <div class="ig-btns"><span class="follow">Ikuti</span><span>Kirim Pesan</span><span class="add"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21c0-4 3-6 7-6s7 2 7 6M19 8v6M16 11h6"/></svg></span></div>
+            <div class="ig-sug-head"><b style="font-size:11px">Disarankan untuk Anda</b><span>Lihat semua</span></div>
+            <div class="ig-cards">
+              <div class="ig-card"><span class="x" aria-hidden="true">✕</span><svg width="56" height="56" style="border-radius:50%;display:block;margin:0 auto" aria-hidden="true"><use href="#silhouette"/></svg><p>adekkhury_</p><small>ini.incessHury</small><span class="f">Ikuti</span></div>
+              <div class="ig-card"><span class="x" aria-hidden="true">✕</span><img data-work="1" alt=""><p>ftrsbyllh_</p><small>Shabyil_</small><span class="f">Ikuti</span></div>
+            </div>
+            <div class="ig-hl"><div><i style="background:#12161d"></i><span>Luh</span></div><div><i style="background:#000"></i><span>Med</span></div><div><i style="background:#26302f"></i><span>- 🎨 -</span></div><div><i style="background:#1c110c"></i><span>-AKSEN-</span></div></div>
+            <div class="ig-tabs">
+              <span class="on"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><circle cx="12" cy="12" r="3"/><path d="M9 5l1-2h4l1 2"/></svg>
+            </div>
+          </div><span class="ig-home" aria-hidden="true"></span></div>
+        </figure>
+      </div>
+    </div>
+    <div class="profile-right rv">
+      <form class="searchbar" role="search" id="ig-form">
+        <span class="ig-badge"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg></span>
+        <label for="ig-url" class="sr-only">Instagram profile link</label>
+        <input id="ig-url" type="url" inputmode="url" spellcheck="false" value="https://instagram.com/ohmib_" placeholder="https://instagram.com/yourhandle">
+        <a class="go" id="ig-go" href="https://instagram.com/ohmib_" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram profile">↗</a>
+      </form>
+      <p class="mono gold profile-note">Editable link · the phone updates as you type</p>
+      <h2 id="works-title" class="display h-lg profile-title">Selected<br>Works<span class="dot-m">.</span></h2>
+      <p class="profile-cta"><a href="project.html" class="btn btn-magenta">See all projects <span class="arr" aria-hidden="true">↗</span></a></p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer"><div class="wrap">
+  <div><p class="display">BIMA<span class="dot-m">.</span> <span class="light">— Personal Creative Portfolio</span></p><p class="mono">© 2026 Bima. All Rights Reserved.</p></div>
+  <div class="social"><a class="chip" id="f-ig" href="https://instagram.com/ohmib_" target="_blank" rel="noopener noreferrer">Instagram</a><a class="chip" id="f-be" href="https://behance.net/yourname" target="_blank" rel="noopener noreferrer">Behance</a><a class="chip" href="#main" data-go="top">Back to top ↑</a></div>
+</div></footer>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
